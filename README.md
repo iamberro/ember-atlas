@@ -1,5 +1,9 @@
 # Ember Atlas — a salvage survey of the Halcyon Reach
 
+[![make.fun bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/iamberro/ember-atlas/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/iamberro/ember-atlas/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 An original space exploration game built for the make.fun bounty
 **"Make the best space exploration game"**
 (`best-space-exploration-game-20261204-1200`, $175, 50 places paid).
